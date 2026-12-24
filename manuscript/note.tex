@@ -1,0 +1,161 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Mahler orders 16 and 15 for Ding's modulus-seven indicator Stern series},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Mahler equations and linear independence; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Mahler orders 16 and 15 for Ding's\\modulus-seven indicator Stern series}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{23 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For the modulus-seven indicator in Ding's Question~5 (arXiv:2612.17056v2, \S13, p.~41), we obtain least homogeneous $2$-Mahler order $16$ and least order $15$ with a nonzero rational right-hand side. In fact, any sixteen members of the family consisting of $1$ and the first seventeen binary dilations are linearly independent over $\mathbb Q(x)$. We reduce any dependence among the sixteen coordinate series to a relation of degree at most one. We then test all maximal minors of a single matrix modulo $103$. The independence and order statements also hold in characteristic $103$.
+\end{abstract}
+
+\section{Which dilations are needed?}
+Ding \cite[\S13, p.~41, item~5]{ding} includes the following among the problems that ``remain open.''
+\begin{quote}
+``Determine the minimal $2$-Mahler functional equations satisfied by the generating functions of $a_m(n)$, $b_2(n)$, and $s_{\mathrm{TM}}(n)$, and establish their transcendence over $\mathbb Q(x)$ and algebraic independence relative to the Stern generating function.''
+\end{quote}
+We answer the minimal-equation part for $a_7$ \cite[p.~31, (10.1)]{ding}. The homogeneous and inhomogeneous orders are $16$ and $15$, respectively. They differ because any sixteen of the first seventeen dilations span the constant series, and no fifteen do.
+
+\begin{theorem}\label{main}
+Define integers $a(0)=0$, $a(1)=1$ and, for $n\ge1$,
+\[
+ a(2n)=a(n),\qquad a(2n+1)=
+ \begin{cases}2a(n)&7\mid a(n),\\ a(n)+a(n+1)&7\nmid a(n).\end{cases}
+\]
+Let $K$ be a field of characteristic zero or $103$. For an integer $h\ge1$, put $A_i=\sum_{n\ge0}a(n)x^{h2^i n}$ in $K[[x]]$ for $0\le i\le16$, mapping the integers into $K$ after computing the recurrence. In $K((x))$ the family
+\[
+ 1,\quad A_0,\quad A_1,\quad\ldots,\quad A_{16}
+\]
+has rank $16$ over $K(x)$, and every sixteen members are linearly independent.
+\end{theorem}
+
+Ding's Theorem~7 \cite[pp.~33--34, (10.6)]{ding} gives $2$-kernel rank $16$ for this sequence. That rank measures the rational span of the subsequences $n\mapsto a(2^j n+r)$, $j\ge0$, $0\le r<2^j$. Theorem~\ref{main} concerns relations with coefficients that can depend on $x$. The distinction matters at modulus eight, where the kernel rank is $24$ and the homogeneous order is $21$ \cite[pp.~1--3, Theorem~1]{eight}.
+
+\section{The sixteen coordinates}
+We specialize Ding's representation \cite[Lemma~8, pp.~31--32, and proof of Theorem~7, p.~34]{ding}. We use the slope notation of Ma and Zhang \cite[\S2, p.~2]{five} for modulus five. Use the ordered basis
+\[
+ e,\quad f_0,g_0,\ f_1,g_1,\ \ldots,\ f_6,g_6,\quad w
+\]
+of $\mathbb Z^{16}$. Put $V(0)=e$. For $n>0$, write $u=a(n)$ and $v=a(n+1)$. If $7\mid u$, put $V(n)=uw$. Otherwise put $V(n)=uf_r+vg_r$, where $r=v/u$ in $\mathbb F_7$. Only the subscripts use arithmetic modulo seven. The row $\ell$ that takes value one on $w$ and every $f_r$, and zero elsewhere, reads $\ell V(n)=a(n)$.
+
+Define integer matrices $E,O$ by the following table. The letters $u,v$ in it are arbitrary integers, and $t=r/(1+r)$ is used only for $r\ne6$.
+\[
+\begin{array}{lll}
+\toprule
+z&Ez&Oz\\
+\midrule
+e&e&f_1+g_1\\
+uw&uw&2uw\\
+uf_r+vg_r\ (r\ne6)&uf_{r+1}+(u+v)g_{r+1}&(u+v)f_t+vg_t\\
+uf_6+vg_6&uf_0+(u+v)g_0&(u+v)w\\
+\bottomrule
+\end{array}
+\]
+Indeed, when $7\nmid u$ the two child pairs are $(u,u+v)$ and $(u+v,v)$. The second child has first entry divisible by seven exactly when $r=6$. When $7\mid u$, both children retain divisibility, so the second entry can be discarded. The seed row accounts for $a(1)=a(2)=1$. Thus $V(2n)=EV(n)$ and $V(2n+1)=OV(n)$ for all $n\ge0$. 
+Write $A(x)=\sum_{n\ge0}a(n)x^n$, $C(x)=\sum_{n\ge0}V(n)x^n$ and $M(x)=E+xO$ over $K$. Splitting by parity gives
+\begin{equation}\label{system}
+ C(x)=M(x)C(x^2),\qquad A(x)=\ell C(x),\qquad e^{\mathsf T}C(x)=1.
+\end{equation}
+The seed occurs only at zero. Also $E$ fixes $e,w$ and permutes the seven pairs of basis vectors with a determinant-one shear on each pair. Exchanging blocks of length two has positive sign, so $\det M(0)=1$.
+
+\section{From sections to determinants}
+\begin{proof}[Proof of Theorem~\ref{main}]
+We first show that the entries of $C(x)$ are independent over $K(x)$. After clearing denominators, a dependence would give a nonzero polynomial row $p$ with $pC=0$. Choose one of least maximum entry degree $d$. We use the degree reduction of Adamczewski and Faverjon \cite[Lemma~7.5, pp.~83--84]{af}, giving the argument over $K$.
+
+Since $M$ is invertible over $K(x)$, the row $pM$ is nonzero. Write
+\[
+ p(x)M(x)=q_0(x^2)+xq_1(x^2).
+\]
+By \eqref{system} the product of this row with $C(x^2)$ vanishes. Its even and odd parts give $q_j C=0$ for $j=0,1$. Some $q_j$ is nonzero and has degree at most $\lfloor(d+1)/2\rfloor$, forcing $d\le1$.
+
+Write $p=b+xc$ for constant rows $b,c$, and put $V(-1)=0$. The coefficient of $x^n$ gives $bV(n)+cV(n-1)=0$. Form the integer matrix $B$ with rows $(V(n)^{\mathsf T}, V(n-1)^{\mathsf T})$ for
+\[
+ n=0,1,\ldots,20,\ 22,23,24,26,27,32,36,37,39,44,48
+\]
+in that order. The finite calculation below gives
+\begin{equation}\label{small}
+ \det B\equiv93\pmod{103}.
+\end{equation}
+Thus $B$ is invertible over $K$ and $b=c=0$, a contradiction.
+
+The entries of $C(x^N)$ remain independent for every integer $N\ge1$. Write any polynomial relation row uniquely as $\sum_{r=0}^{N-1}x^r p_r(x^N)$. Separating exponents modulo $N$ gives $p_r C=0$ for each $r$, hence $p_r=0$. This also works when the characteristic divides $N$.
+
+As in the modulus-five construction \cite[\S3, pp.~2--3]{five}, define the $17\times16$ matrix $R(x)$ with rows
+\[
+ R_i(x)=\ell\prod_{j=i}^{15} M(x^{2^j})\qquad(0\le i\le16)
+\]
+with increasing indices from left to right and empty product $I$. Append the row $e^{\mathsf T}$ to obtain $T(x)$. Iteration of \eqref{system} gives
+\begin{equation}\label{family}
+ (A_0,\ldots,A_{16},1)^{\mathsf T}=T(x^h)C(x^{h2^{16}}).
+\end{equation}
+For a set $J$ of sixteen row indices let $T_J$ retain those rows in increasing order. We find
+\begin{equation}\label{test}
+ \prod_{\substack{J\subset\{0,\ldots,17\}\\ |J|=16}}\det T_J(2)\equiv41\pmod{103}.
+\end{equation}
+Every factor is therefore nonzero modulo $103$ and over the integers. Each determinant is a nonzero polynomial over $K$ and stays so upon replacing $x$ by $x^h$. Thus any sixteen entries on the left of \eqref{family} are an invertible linear transform of sixteen independent series. All eighteen lie in their span.
+\end{proof}
+
+\paragraph{Finite calculations.}
+For \eqref{small} start at $V(0)=e$ and apply the two digit rules successively for $1\le n\le48$. For \eqref{test} start with $S=[\ell]$ and $z=2$. Sixteen times replace $S$ by $SM(z)$ with $\ell$ appended as a last row, then square $z$. This gives $R(2)$. Append $e^{\mathsf T}$ and take the product of the determinants obtained by deleting each pair of rows. All arithmetic can be done modulo $103$. In each column move the first available nonzero pivot into place and subtract multiples of its row to clear the entries below. Multiply the pivots, reversing sign for each row exchange. A missing pivot gives zero. The accompanying \texttt{verify.py} implements both calculations.
+
+\section{The two minimal equations}
+Adamczewski and Faverjon \cite[\S2.1, Lemma~2.2, pp.~562--563]{eff} relate inhomogeneous order to the span of $1$ and the dilations. Here the independence theorem also determines which terms must occur.
+
+\begin{corollary}\label{orders}
+Let $a_7(0)=0$, $a_7(1)=1$ and, for $n\ge1$, let $a_7(2n)=a_7(n)$ and $a_7(2n+1)=a_7(n)+a_7(n+\mathbf{1}_{7\nmid a_7(n)})$, where $\mathbf{1}$ denotes the indicator \cite[p.~31, (10.1)]{ding}. For any integer $h\ge1$ and field $K$ of characteristic zero or $103$, set $F(x)=\sum_{n\ge0}a_7(n)x^{hn}$ in $K[[x]]$, reducing coefficients after the integer recurrence. For equations in $K((x))$ of the form
+\[
+ \sum_{i=0}^k p_i(x) F(x^{2^i})=b(x),\qquad p_i,b\in K(x),\quad p_k\ne0,
+\]
+the least $k$ is $16$ for $b=0$ and $15$ for any prescribed $b\ne0$. Every $p_i$ at the least order is nonzero. The minimal homogeneous equation is unique up to scaling in $K(x)$. For fixed nonzero $b$, the coefficients of the minimal equation are unique.
+The same least orders hold for polynomial coefficients with zero or freely chosen nonzero polynomial right-hand side, respectively.
+\end{corollary}
+
+\newpage
+\begin{proof}
+For a $17\times16$ matrix $U$ let $d_i(U)=(-1)^i\det U^{\widehat i}$, deleting row $i$ numbered from zero. As in \cite[p.~3, (2)]{five}, prepending a copy of any column and expanding the zero determinant along that copy shows that the row of $d_i$ annihilates $U$. Write $U=R(x^h)$ and form $S$ by replacing the last row of $U$ by $e^{\mathsf T}$. Then \eqref{family} gives
+\begin{equation}\label{eqs}
+ \sum_{i=0}^{16}d_i(U)A_i=0,\qquad
+ \sum_{i=0}^{15}d_i(S)A_i=-d_{16}(S).
+\end{equation}
+All these maximal minors are nonzero by \eqref{test}. Theorem~\ref{main} excludes every nontrivial relation on at most sixteen members, and each displayed relation uses seventeen. Each such family has rank sixteen, so its relation space is one-dimensional. Scaling the second equation to a prescribed nonzero $b$ fixes the scalar uniquely. The displayed polynomials themselves attain both minima in $K[[x]]$.
+\end{proof}
+
+\paragraph{Proof scope.}
+{\small\raggedright
+The Lean results concern $K=\mathbb Q$ and $h=1$. The \href{https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S1/Recurrence/DingOriginalIndicator/ASevenDigitModel.lean}{digit model} proves the two transitions and the output formula in
+\texttt{digitVector\_even}, \texttt{digitVector\_odd} and \texttt{digitVector\_read}.
+The \href{https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S1/Recurrence/DingOriginalIndicator/ASevenCoordinates.lean}{coordinate series} satisfy the output and transition identities of \eqref{system} by \texttt{series\_output} and
+\texttt{coordinates\_recurrence}. Their polynomial independence is
+\texttt{independent\_coordinates}. The \href{https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S1/Recurrence/DingOriginalIndicator/ASevenMahlerOrder.lean}{order theorem}
+\texttt{ding\_q5\_a\_seven} proves the homogeneous equation in \eqref{eqs}, its nonzero last coefficient and least homogeneous order over $\mathbb Q[x]$ and $\mathbb Q(x)$. The full independence assertion and the further conclusions of Corollary~\ref{orders} follow from the written proof with the finite tests \eqref{small} and \eqref{test}.\par}
+
+\begin{thebibliography}{9}
+\small\raggedright
+\bibitem{af} B. Adamczewski and C. Faverjon, \emph{M\'ethode de Mahler : relations lin\'eaires, transcendance et applications aux nombres automatiques}, Proc. London Math. Soc. (3) 115 (2017), 55--90. \href{https://doi.org/10.1112/plms.12038}{doi:10.1112/plms.12038}.
+\bibitem{eff} B. Adamczewski and C. Faverjon, \emph{M\'ethode de Mahler, transcendance et relations lin\'eaires : aspects effectifs}, J. Th\'eor. Nombres Bordeaux 30 (2018), 557--573. \href{https://doi.org/10.5802/jtnb.1039}{doi:10.5802/jtnb.1039}.
+\bibitem{ding} Y. Ding, \emph{Reduction and Complexity of Meta-Automatic and Meta-Regular Sequences}, 11 December 2026. \href{https://arxiv.org/abs/2612.17056v2}{arXiv:2612.17056v2}.
+\bibitem{five} H. Ma and W. Zhang, \emph{The minimal 2-Mahler equation for Ding's modulus-five indicator Stern sequence}, deposited 21 December 2026. \href{https://zenodo.org/records/25503759}{doi:10.5281/zenodo.25503759}.
+\bibitem{eight} H. Ma and W. Zhang, \emph{Mahler orders 21 and 20 for Ding's modulus-eight indicator Stern series}, deposited 22 December 2026. \href{https://zenodo.org/records/25534794}{doi:10.5281/zenodo.25534794}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

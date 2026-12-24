@@ -1,0 +1,23 @@
+{
+  "id": "ding-2026-original-indicator-mahler-order-modulus-seven",
+  "revision": 1,
+  "problem_ids": [
+    "ding-2026-original-indicator-mahler-order-modulus-seven"
+  ],
+  "topic": "Minimal homogeneous and inhomogeneous 2-Mahler equations for the original modulus-seven indicator Stern series",
+  "title": "Mahler orders 16 and 15 for Ding's modulus-seven indicator Stern series",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "For the modulus-seven indicator in Ding's Question 5 (arXiv:2612.17056v2, §13, p. 41), we obtain least homogeneous 2-Mahler order 16 and least order 15 with a nonzero rational right-hand side. In fact, any sixteen members of the family consisting of 1 and the first seventeen binary dilations are linearly independent over Q(x). We reduce any dependence among the sixteen coordinate series to a relation of degree at most one. We then test all maximal minors of a single matrix modulo 103. The independence and order statements also hold in characteristic 103.",
+  "summary": "Ding's modulus-seven indicator series has least homogeneous order 16. A nonzero rational right-hand side lowers the least order to 15. Any sixteen members of the family consisting of 1 and the first seventeen binary dilations are independent, even after the substitution x ↦ x^h for any positive integer h.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S1/Recurrence/DingOriginalIndicator/ASevenMahlerOrder.lean"
+}

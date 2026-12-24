@@ -1,0 +1,78 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:ding-2026-original-indicator-mahler-order-modulus-seven:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S1/Recurrence/DingOriginalIndicator/ASevenMahlerOrder.lean"
+      },
+      "lineage": "collected:ding-2026-original-indicator-mahler-order-modulus-seven:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ding-2026-original-indicator-mahler-order-modulus-seven",
+      "scope": "in_scope",
+      "statement": "Define integers $a(0)=0$, $a(1)=1$ and, for $n\\ge1$,\n\\[\n a(2n)=a(n),\\qquad a(2n+1)=\n \\begin{cases}2a(n)&7\\mid a(n),\\\\ a(n)+a(n+1)&7\\nmid a(n).\\end{cases}\n\\]\nLet $K$ be a field of characteristic zero or $103$. For an integer $h\\ge1$, put $A_i=\\sum_{n\\ge0}a(n)x^{h2^i n}$ in $K[[x]]$ for $0\\le i\\le16$, mapping the integers into $K$ after computing the recurrence. In $K((x))$ the family\n\\[\n 1,\\quad A_0,\\quad A_1,\\quad\\ldots,\\quad A_{16}\n\\]\nhas rank $16$ over $K(x)$, and every sixteen members are linearly independent.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Mahler orders 16 and 15 for Ding's modulus-seven indicator Stern series",
+      "toolchain": null,
+      "version": 1,
+      "work": "ding-2026-original-indicator-mahler-order-modulus-seven"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:ding-2026-original-indicator-mahler-order-modulus-seven:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S1/Recurrence/DingOriginalIndicator/ASevenMahlerOrder.lean"
+      },
+      "lineage": "collected:ding-2026-original-indicator-mahler-order-modulus-seven:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ding-2026-original-indicator-mahler-order-modulus-seven",
+      "scope": "in_scope",
+      "statement": "Let $a_7(0)=0$, $a_7(1)=1$ and, for $n\\ge1$, let $a_7(2n)=a_7(n)$ and $a_7(2n+1)=a_7(n)+a_7(n+\\mathbf{1}_{7\\nmid a_7(n)})$, where $\\mathbf{1}$ denotes the indicator \\cite[p.~31, (10.1)]{ding}. For any integer $h\\ge1$ and field $K$ of characteristic zero or $103$, set $F(x)=\\sum_{n\\ge0}a_7(n)x^{hn}$ in $K[[x]]$, reducing coefficients after the integer recurrence. For equations in $K((x))$ of the form\n\\[\n \\sum_{i=0}^k p_i(x) F(x^{2^i})=b(x),\\qquad p_i,b\\in K(x),\\quad p_k\\ne0,\n\\]\nthe least $k$ is $16$ for $b=0$ and $15$ for any prescribed $b\\ne0$. Every $p_i$ at the least order is nonzero. The minimal homogeneous equation is unique up to scaling in $K(x)$. For fixed nonzero $b$, the coefficients of the minimal equation are unique.\nThe same least orders hold for polynomial coefficients with zero or freely chosen nonzero polynomial right-hand side, respectively.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Mahler orders 16 and 15 for Ding's modulus-seven indicator Stern series",
+      "toolchain": null,
+      "version": 1,
+      "work": "ding-2026-original-indicator-mahler-order-modulus-seven"
+    }
+  ]
+}

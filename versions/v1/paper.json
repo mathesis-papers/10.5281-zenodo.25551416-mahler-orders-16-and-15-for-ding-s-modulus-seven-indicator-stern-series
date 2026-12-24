@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 73390,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "69bcb1496994be6c57e161641c86b7d8142d1d55999e454b6c4478ab4eb0eb24",
+      "sha256": "69bcb1496994be6c57e161641c86b7d8142d1d55999e454b6c4478ab4eb0eb24"
+    },
+    "source": {
+      "bytes": 8619,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "7860ec60753e68688307589391cc6fca9669825d98f10e45ffa1bc7145c93bfc",
+      "sha256": "7860ec60753e68688307589391cc6fca9669825d98f10e45ffa1bc7145c93bfc"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "For the modulus-seven indicator in Ding's Question 5 (arXiv:2612.17056v2, §13, p. 41), we obtain least homogeneous 2-Mahler order 16 and least order 15 with a nonzero rational right-hand side. In fact, any sixteen members of the family consisting of 1 and the first seventeen binary dilations are linearly independent over Q(x). We reduce any dependence among the sixteen coordinate series to a relation of degree at most one. We then test all maximal minors of a single matrix modulo 103. The independence and order statements also hold in characteristic 103.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S1/Recurrence/DingOriginalIndicator/ASevenMahlerOrder.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 73390,
+      "sha256": "69bcb1496994be6c57e161641c86b7d8142d1d55999e454b6c4478ab4eb0eb24",
+      "url": "/api/v1/collected-papers/ding-2026-original-indicator-mahler-order-modulus-seven/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-23T21:01:43.414166202Z",
+    "record": "ding-2026-original-indicator-mahler-order-modulus-seven",
+    "repository_name": "10.5281-zenodo.25551416-mahler-orders-16-and-15-for-ding-s-modulus-seven-indicator-stern-series",
+    "source": {
+      "bytes": 8619,
+      "sha256": "7860ec60753e68688307589391cc6fca9669825d98f10e45ffa1bc7145c93bfc",
+      "url": "/api/v1/collected-papers/ding-2026-original-indicator-mahler-order-modulus-seven/files/source?version=1"
+    },
+    "title": "Mahler orders 16 and 15 for Ding's modulus-seven indicator Stern series",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-23T21:01:43.414166202Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "ding-2026-original-indicator-mahler-order-modulus-seven"
+  }
+}
