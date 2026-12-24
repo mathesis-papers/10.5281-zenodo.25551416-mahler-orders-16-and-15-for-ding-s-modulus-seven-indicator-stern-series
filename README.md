@@ -5,13 +5,15 @@
 For the modulus-seven indicator in Ding's Question 5 (arXiv:2612.17056v2, §13, p. 41), we obtain least homogeneous 2-Mahler order 16 and least order 15 with a nonzero rational right-hand side. In fact, any sixteen members of the family consisting of 1 and the first seventeen binary dilations are linearly independent over Q(x). We reduce any dependence among the sixteen coordinate series to a relation of degree at most one. We then test all maximal minors of a single matrix modulo 103. The independence and order statements also hold in characteristic 103.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25551417](https://doi.org/10.5281/zenodo.25551417)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25551416](https://doi.org/10.5281/zenodo.25551416)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [ding-2026-original-indicator-mahler-order-modulus-seven](https://mathesis-omega-research.apps.chrono-ai.fun/papers/ding-2026-original-indicator-mahler-order-modulus-seven?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Mahler orders 16 and 15 for Ding's modulus-seven indicator Stern series. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/ding-2026-original-indicator-mahler-order-modulus-seven?version=1
+Haobo Ma, Wenlin Zhang (2026). Mahler orders 16 and 15 for Ding's modulus-seven indicator Stern series. Mathesis, version 1. https://doi.org/10.5281/zenodo.25551417
 
 ## Statement progress
 
